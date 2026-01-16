@@ -1,0 +1,17 @@
+﻿# Data and output (BIG FILES — NEVER in Git)
+data/
+output/
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
